@@ -1,0 +1,6 @@
+__pycache__/
+.deckkit/
+render-*/
+example-assets/
+*.pptx
+.DS_Store

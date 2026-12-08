@@ -1,0 +1,15 @@
+{
+  "name": "hackathon-pitch-deck",
+  "owner": {
+    "name": "saksham1702"
+  },
+  "description": "One plugin: a Claude Code skill for making hackathon and demo-day pitch decks.",
+  "plugins": [
+    {
+      "name": "hackathon-pitch-deck",
+      "source": "./",
+      "description": "Pitch decks for hackathons and demo days: story, sourced numbers, Morph and video built from code, render-and-look checks, script and judge Q&A.",
+      "version": "0.1.0"
+    }
+  ]
+}

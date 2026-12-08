@@ -1,0 +1,9 @@
+{
+  "name": "hackathon-pitch-deck",
+  "version": "0.1.0",
+  "description": "Make hackathon and demo-day pitch decks the way winning teams do: story first, every number traced to its source, built from code with Morph and self-playing video, rendered and checked slide by slide, with the pitch script and judge Q&A.",
+  "author": { "name": "saksham1702" },
+  "repository": "https://github.com/saksham1702/hackathon-pitch-deck",
+  "license": "MIT",
+  "keywords": ["pitch deck", "hackathon", "powerpoint", "pptx", "presentation", "demo day"]
+}
